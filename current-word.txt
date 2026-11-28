@@ -1,10 +1,10 @@
 {
-  "word": "Boketto",
-  "phonetic": "boh-KET-toh",
+  "word": "Komorebi",
+  "phonetic": "koh-moh-REH-bee",
   "partOfSpeech": "noun",
-  "definition": "The act of gazing vacantly into the distance without thinking, as if lost in thought, but actually thinking of nothing at all.",
+  "definition": "The sunlight that filters through the leaves of trees, creating a dappled effect.",
   "locale": "JAPANESE",
-  "example": "HoneyBear and JellyBean found a peaceful spot to engage in boketto, simply staring at the passing clouds.",
-  "sourceUrl": "https://www.tofugu.com/japanese/boketto/",
-  "generatedDate": "Thu Nov 26 2026"
+  "example": "HoneyBear and JellyBean enjoyed the beautiful komorebi shimmering through the forest canopy.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Komorebi",
+  "generatedDate": "Sat Nov 28 2026"
 }
