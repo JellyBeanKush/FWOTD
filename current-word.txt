@@ -1,10 +1,10 @@
 {
-  "word": "Goya",
-  "phonetic": "GOY-uh",
-  "partOfSpeech": "noun",
-  "definition": "The aesthetic pleasure and goosebumps experienced when hearing a beautiful story or piece of music.",
-  "locale": "URDU",
-  "example": "HoneyBear and JellyBean felt a profound Goya listening to the ancient legends, giving them delightful goosebumps.",
-  "sourceUrl": "https://www.thebetterindia.com/152777/urdu-words-no-english-translation-beautiful-language-pakistan-india/",
-  "generatedDate": "Sun Nov 29 2026"
+  "word": "Hyggelig",
+  "phonetic": "HOO-guh-lee",
+  "partOfSpeech": "adjective",
+  "definition": "Describing something as cozy, comfortable, or pleasant, often evoking a sense of well-being and contentment.",
+  "locale": "DANISH",
+  "example": "HoneyBear and JellyBean found their small cabin very hyggelig during the snowy evening.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hygge",
+  "generatedDate": "Tue Dec 01 2026"
 }

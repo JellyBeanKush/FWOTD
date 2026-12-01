@@ -1,5 +1,15 @@
 [
   {
+    "word": "Hyggelig",
+    "phonetic": "HOO-guh-lee",
+    "partOfSpeech": "adjective",
+    "definition": "Describing something as cozy, comfortable, or pleasant, often evoking a sense of well-being and contentment.",
+    "locale": "DANISH",
+    "example": "HoneyBear and JellyBean found their small cabin very hyggelig during the snowy evening.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hygge",
+    "generatedDate": "Tue Dec 01 2026"
+  },
+  {
     "word": "Goya",
     "phonetic": "GOY-uh",
     "partOfSpeech": "noun",
