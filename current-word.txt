@@ -1,10 +1,10 @@
 {
-  "word": "Hyggelig",
-  "phonetic": "HOO-guh-lee",
-  "partOfSpeech": "adjective",
-  "definition": "Describing something as cozy, comfortable, or pleasant, often evoking a sense of well-being and contentment.",
-  "locale": "DANISH",
-  "example": "HoneyBear and JellyBean found their small cabin very hyggelig during the snowy evening.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Hygge",
-  "generatedDate": "Tue Dec 01 2026"
+  "word": "Tartle",
+  "phonetic": "TAR-tl",
+  "partOfSpeech": "verb",
+  "definition": "To act in hesitation while introducing someone because you have forgotten their name.",
+  "locale": "SCOTS",
+  "example": "HoneyBear began to tartle when JellyBean asked him to introduce the new guest.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Scots_language",
+  "generatedDate": "Wed Dec 02 2026"
 }
