@@ -1,10 +1,10 @@
 {
-  "word": "Schadenfreude",
-  "phonetic": "SHAH-den-froy-duh",
+  "word": "Toska",
+  "phonetic": "TOS-kuh",
   "partOfSpeech": "noun",
-  "definition": "Pleasure derived by someone from another person's misfortune.",
-  "locale": "German",
-  "example": "HoneyBear showed secret schadenfreude when JellyBean tripped over the rug.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Schadenfreude",
-  "generatedDate": "Fri Dec 04 2026"
+  "definition": "A sensation of great mental anguish, longing, or spiritual pain without any specific cause.",
+  "locale": "Russian",
+  "example": "HoneyBear felt deep toska while JellyBean was away eating sweet honey.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Toska_(Russian)",
+  "generatedDate": "Sat Dec 05 2026"
 }

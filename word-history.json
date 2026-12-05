@@ -1,5 +1,15 @@
 [
   {
+    "word": "Toska",
+    "phonetic": "TOS-kuh",
+    "partOfSpeech": "noun",
+    "definition": "A sensation of great mental anguish, longing, or spiritual pain without any specific cause.",
+    "locale": "Russian",
+    "example": "HoneyBear felt deep toska while JellyBean was away eating sweet honey.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Toska_(Russian)",
+    "generatedDate": "Sat Dec 05 2026"
+  },
+  {
     "word": "Schadenfreude",
     "phonetic": "SHAH-den-froy-duh",
     "partOfSpeech": "noun",
