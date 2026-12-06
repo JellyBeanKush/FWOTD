@@ -1,10 +1,10 @@
 {
-  "word": "Toska",
-  "phonetic": "TOS-kuh",
+  "word": "Sobremesa",
+  "phonetic": "so-bre-ME-sah",
   "partOfSpeech": "noun",
-  "definition": "A sensation of great mental anguish, longing, or spiritual pain without any specific cause.",
-  "locale": "Russian",
-  "example": "HoneyBear felt deep toska while JellyBean was away eating sweet honey.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Toska_(Russian)",
-  "generatedDate": "Sat Dec 05 2026"
+  "definition": "The time spent lingering around the table after finishing a meal, engaging in conversation.",
+  "locale": "SPANISH",
+  "example": "HoneyBear and JellyBean enjoyed a long sobremesa after eating their delicious dinner.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sobremesa",
+  "generatedDate": "Sun Dec 06 2026"
 }
