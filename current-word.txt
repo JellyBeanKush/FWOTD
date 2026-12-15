@@ -1,10 +1,10 @@
 {
-  "word": "Komorebi",
-  "phonetic": "koh-moh-reh-bee",
+  "word": "Meraki",
+  "phonetic": "meh-RAH-kee",
   "partOfSpeech": "noun",
-  "definition": "The sunlight filtering through the leaves of trees.",
-  "locale": "JAPANESE",
-  "example": "HoneyBear and JellyBean enjoyed the warm komorebi while walking through the dense forest.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Komorebi",
-  "generatedDate": "Mon Dec 14 2026"
+  "definition": "To do something with soul, creativity, or love, leaving a piece of yourself in your work.",
+  "locale": "Greek",
+  "example": "HoneyBear and JellyBean painted the kitchen wall with pure meraki and intense joy.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Meraki",
+  "generatedDate": "Tue Dec 15 2026"
 }
