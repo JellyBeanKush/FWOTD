@@ -1,10 +1,10 @@
 {
-  "word": "Meraki",
-  "phonetic": "meh-RAH-kee",
+  "word": "Luftmensch",
+  "phonetic": "LOOFT-mensh",
   "partOfSpeech": "noun",
-  "definition": "To do something with soul, creativity, or love, leaving a piece of yourself in your work.",
-  "locale": "Greek",
-  "example": "HoneyBear and JellyBean painted the kitchen wall with pure meraki and intense joy.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Meraki",
-  "generatedDate": "Tue Dec 15 2026"
+  "definition": "An impractical dreamer who has no business skills and lives with their head in the clouds.",
+  "locale": "YIDDISH",
+  "example": "HoneyBear called JellyBean a luftmensch while she daydreamed about floating among the stars.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Luftmensch",
+  "generatedDate": "Wed Dec 16 2026"
 }
