@@ -1,5 +1,15 @@
 [
   {
+    "word": "Fernweh",
+    "phonetic": "FAIRN-vay",
+    "partOfSpeech": "noun",
+    "definition": "An ache for distant places and an intense desire to travel the world.",
+    "locale": "GERMAN",
+    "example": "HoneyBear and JellyBean felt deep fernweh while looking at the old travel map together.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fernweh",
+    "generatedDate": "Thu Dec 17 2026"
+  },
+  {
     "word": "Luftmensch",
     "phonetic": "LOOFT-mensh",
     "partOfSpeech": "noun",

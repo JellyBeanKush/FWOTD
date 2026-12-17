@@ -1,10 +1,10 @@
 {
-  "word": "Luftmensch",
-  "phonetic": "LOOFT-mensh",
+  "word": "Fernweh",
+  "phonetic": "FAIRN-vay",
   "partOfSpeech": "noun",
-  "definition": "An impractical dreamer who has no business skills and lives with their head in the clouds.",
-  "locale": "YIDDISH",
-  "example": "HoneyBear called JellyBean a luftmensch while she daydreamed about floating among the stars.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Luftmensch",
-  "generatedDate": "Wed Dec 16 2026"
+  "definition": "An ache for distant places and an intense desire to travel the world.",
+  "locale": "GERMAN",
+  "example": "HoneyBear and JellyBean felt deep fernweh while looking at the old travel map together.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Fernweh",
+  "generatedDate": "Thu Dec 17 2026"
 }
