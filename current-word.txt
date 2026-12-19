@@ -1,10 +1,10 @@
 {
-  "word": "Waldeinsamkeit",
-  "phonetic": "VAHLD-ine-zohm-kite",
+  "word": "Kalsarikännit",
+  "phonetic": "KAHL-sah-ri-kyn-nit",
   "partOfSpeech": "noun",
-  "definition": "The feeling of being alone in the woods and connected to nature.",
-  "locale": "German",
-  "example": "HoneyBear and JellyBean experienced deep waldeinsamkeit while walking through the quiet ancient forest.",
-  "sourceUrl": "https://en.wiktionary.org/wiki/Waldeinsamkeit",
-  "generatedDate": "Fri Dec 18 2026"
+  "definition": "The-feeling-of-drinking-alcohol-at-home-alone-in-your-underwear-with-no-intention-of-going-out.",
+  "locale": "Finnish",
+  "example": "HoneyBear and JellyBean enjoyed kalsarikännit while watching funny movies on the couch.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Finnish_culture",
+  "generatedDate": "Sat Dec 19 2026"
 }
