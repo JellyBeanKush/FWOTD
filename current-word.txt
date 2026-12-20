@@ -1,10 +1,10 @@
 {
-  "word": "Kalsarikännit",
-  "phonetic": "KAHL-sah-ri-kyn-nit",
+  "word": "Gigil",
+  "phonetic": "gee-GILL",
   "partOfSpeech": "noun",
-  "definition": "The-feeling-of-drinking-alcohol-at-home-alone-in-your-underwear-with-no-intention-of-going-out.",
-  "locale": "Finnish",
-  "example": "HoneyBear and JellyBean enjoyed kalsarikännit while watching funny movies on the couch.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Finnish_culture",
-  "generatedDate": "Sat Dec 19 2026"
+  "definition": "An overwhelming urge to pinch or squeeze something because it is unbearably cute.",
+  "locale": "TAGALOG",
+  "example": "HoneyBear felt intense gigil when JellyBean wore a tiny fuzzy hat.",
+  "sourceUrl": "https://en.wiktionary.org/wiki/gigil",
+  "generatedDate": "Sun Dec 20 2026"
 }
