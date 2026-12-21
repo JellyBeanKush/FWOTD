@@ -1,10 +1,10 @@
 {
-  "word": "Gigil",
-  "phonetic": "gee-GILL",
+  "word": "Schadenfreude",
+  "phonetic": "SHAH-den-froy-duh",
   "partOfSpeech": "noun",
-  "definition": "An overwhelming urge to pinch or squeeze something because it is unbearably cute.",
-  "locale": "TAGALOG",
-  "example": "HoneyBear felt intense gigil when JellyBean wore a tiny fuzzy hat.",
-  "sourceUrl": "https://en.wiktionary.org/wiki/gigil",
-  "generatedDate": "Sun Dec 20 2026"
+  "definition": "Pleasure derived by someone from another person's misfortune.",
+  "locale": "GERMAN",
+  "example": "HoneyBear felt secret schadenfreude when JellyBean tripped over her own clumsy paws.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Schadenfreude",
+  "generatedDate": "Mon Dec 21 2026"
 }
