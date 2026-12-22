@@ -3,8 +3,8 @@
   "phonetic": "SHAH-den-froy-duh",
   "partOfSpeech": "noun",
   "definition": "Pleasure derived by someone from another person's misfortune.",
-  "locale": "GERMAN",
-  "example": "HoneyBear felt secret schadenfreude when JellyBean tripped over her own clumsy paws.",
+  "locale": "German",
+  "example": "HoneyBear felt secret schadenfreude when JellyBean tripped over her own shoelaces.",
   "sourceUrl": "https://en.wikipedia.org/wiki/Schadenfreude",
-  "generatedDate": "Mon Dec 21 2026"
+  "generatedDate": "Tue Dec 22 2026"
 }
