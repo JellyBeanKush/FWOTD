@@ -1,5 +1,15 @@
 [
   {
+    "word": "Tartle",
+    "phonetic": "TAR-tl",
+    "partOfSpeech": "verb",
+    "definition": "The act of hesitating while introducing someone because you have forgotten their name.",
+    "locale": "SCOTS",
+    "example": "HoneyBear had to tartle when JellyBean introduced her new friend yesterday.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Scots_language",
+    "generatedDate": "Wed Dec 23 2026"
+  },
+  {
     "word": "Schadenfreude",
     "phonetic": "SHAH-den-froy-duh",
     "partOfSpeech": "noun",
