@@ -1,10 +1,10 @@
 {
-  "word": "Cafuné",
-  "phonetic": "kah-foo-NAY",
+  "word": "Schadenfreude",
+  "phonetic": "SHAHD-n-froy-duh",
   "partOfSpeech": "noun",
-  "definition": "The tender act of running your fingers through someone's hair.",
-  "locale": "PORTUGUESE",
-  "example": "HoneyBear gave JellyBean a gentle cafuné while they watched the sunset.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Cafun%C3%A9",
-  "generatedDate": "Fri Dec 25 2026"
+  "definition": "Pleasure derived by someone from another person's misfortune.",
+  "locale": "German",
+  "example": "HoneyBear felt secret schadenfreude when JellyBean tripped over her own shoelaces.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Schadenfreude",
+  "generatedDate": "Sat Dec 26 2026"
 }
