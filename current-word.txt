@@ -1,10 +1,10 @@
 {
-  "word": "Iktsuarpok",
-  "phonetic": "IK-tsoo-ar-pok",
+  "word": "Schadenfreude",
+  "phonetic": "SHAH-den-froy-duh",
   "partOfSpeech": "noun",
-  "definition": "The feeling of anticipation that leads you to keep looking outside to see if anyone is coming.",
-  "locale": "Inuit",
-  "example": "HoneyBear and JellyBean constantly checked the front door with growing iktsuarpok for guests.",
-  "sourceUrl": "https://en.wiktionary.org/wiki/iktsuarpok",
-  "generatedDate": "Sun Dec 27 2026"
+  "definition": "Pleasure derived by someone from another person's misfortune.",
+  "locale": "German",
+  "example": "HoneyBear felt pure schadenfreude when JellyBean slipped on the wet kitchen floor.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Schadenfreude",
+  "generatedDate": "Mon Dec 28 2026"
 }
