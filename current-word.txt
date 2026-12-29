@@ -1,10 +1,10 @@
 {
-  "word": "Schadenfreude",
-  "phonetic": "SHAH-den-froy-duh",
+  "word": "Schlimmer Besserung",
+  "phonetic": "SHLIM-mer BES-uh-rung",
   "partOfSpeech": "noun",
-  "definition": "Pleasure derived by someone from another person's misfortune.",
-  "locale": "German",
-  "example": "HoneyBear felt pure schadenfreude when JellyBean slipped on the wet kitchen floor.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Schadenfreude",
-  "generatedDate": "Mon Dec 28 2026"
+  "definition": "A supposed improvement that actually results in a situation becoming much worse than before.",
+  "locale": "GERMAN",
+  "example": "HoneyBear tried fixing the broken clock, but JellyBean watched the disaster unfold.",
+  "sourceUrl": "https://en.wiktionary.org/wiki/schlimmbesserung",
+  "generatedDate": "Tue Dec 29 2026"
 }
