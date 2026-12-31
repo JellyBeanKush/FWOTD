@@ -1,10 +1,10 @@
 {
-  "word": "Schlimmer Besserung",
-  "phonetic": "SHLIM-mer BES-uh-rung",
+  "word": "Meraki",
+  "phonetic": "meh-RAH-kee",
   "partOfSpeech": "noun",
-  "definition": "A supposed improvement that actually results in a situation becoming much worse than before.",
-  "locale": "GERMAN",
-  "example": "HoneyBear tried fixing the broken clock, but JellyBean watched the disaster unfold.",
-  "sourceUrl": "https://en.wiktionary.org/wiki/schlimmbesserung",
-  "generatedDate": "Tue Dec 29 2026"
+  "definition": "The soul, creativity, or love you put into something, leaving a piece of yourself in your work.",
+  "locale": "Greek",
+  "example": "HoneyBear and JellyBean crafted the beautiful painting with pure meraki and joy.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Meraki",
+  "generatedDate": "Thu Dec 31 2026"
 }
