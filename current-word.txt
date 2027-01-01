@@ -1,10 +1,10 @@
 {
-  "word": "Meraki",
-  "phonetic": "meh-RAH-kee",
+  "word": "Mangata",
+  "phonetic": "mong-GAH-tuh",
   "partOfSpeech": "noun",
-  "definition": "The soul, creativity, or love you put into something, leaving a piece of yourself in your work.",
-  "locale": "Greek",
-  "example": "HoneyBear and JellyBean crafted the beautiful painting with pure meraki and joy.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Meraki",
-  "generatedDate": "Thu Dec 31 2026"
+  "definition": "The roadlike reflection of the moon on the water.",
+  "locale": "SWEDISH",
+  "example": "HoneyBear and JellyBean watched the stunning mangata shimmering across the midnight ocean surface.",
+  "sourceUrl": "https://en.wiktionary.org/wiki/m%C3%A5ngata",
+  "generatedDate": "Fri Jan 01 2027"
 }
